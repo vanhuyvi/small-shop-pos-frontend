@@ -7,7 +7,7 @@
 
 Ứng dụng giao diện **Presentation Layer (Single-Page Application)** cho **Hệ thống quản lý bán hàng cho cửa hàng nhỏ**, tách độc lập hoàn toàn khỏi Backend API theo chuẩn kiến trúc **Polyrepo**.
 
-- **Backend API & Tài liệu Kiến trúc Repository:** [`huyvi-code/small-shop-pos-backend`](https://github.com/huyvi-code/small-shop-pos-backend)
+- **Backend API & Tài liệu Kiến trúc Repository:** [`vanhuyvi/small-shop-pos-backend`](https://github.com/vanhuyvi/small-shop-pos-backend)
 
 ---
 
