@@ -38,9 +38,9 @@ Cú pháp bắt buộc: `<type>(<scope>): <mô tả ngắn gọn>`
 
 ## 3. Phân vùng sở hữu để tránh xung đột Git (Frontend)
 
-- **Thành viên 3 (Frontend Core & POS):** `src/services/api/`, `src/components/`, `src/pages/pos/`, `src/pages/customers/`
-- **Thành viên 4 (Frontend Admin):** `src/pages/products/`, `src/pages/inventory/`, `src/pages/reports/`
-- **Tệp dùng chung nhạy cảm** (`package.json`, `vite.config.ts`, `App.tsx`, `nginx.conf`, `src/types/`): Chỉ sửa khi thật sự cần thiết và báo ngay cho thành viên còn lại để pull sớm, tránh conflict khi merge vào `dev`.
+- **Tạ Khánh Toàn (Frontend Dev):** Phụ trách chính toàn bộ `src/services/api/`, `src/components/`, `src/types/`, `src/pages/{pos,products,inventory,customers,orders,reports}/` (`POS-24..POS-33`).
+- **Vi Văn Huy (Team Lead) & Dương Quang Trung (QA):** Hỗ trợ review PR, kiểm tra khớp API Contract với Backend và test E2E giao diện (`POS-36`, `POS-37`).
+- **Tệp dùng chung nhạy cảm** (`package.json`, `vite.config.ts`, `App.tsx`, `nginx.conf`): Chỉ sửa khi thật sự cần thiết và báo nhóm trước khi merge vào `dev`.
 
 ---
 
